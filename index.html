@@ -4,189 +4,466 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Quantum Arena 2.0 — The Upside Down</title>
-  <meta name="description" content="Cinematic single-page landing page for Quantum Arena 2.0, a college technical event themed on Stranger Things and the Upside Down.">
-
-  <!-- Fonts -->
+  <meta name="description" content="Quantum Arena 2.0 — a college technical fest themed on Stranger Things. Domains, timeline, prizes, and more await beyond the Gate.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,700;0,900;1,700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="lock">
 
-  <!-- ── Intro Overlay ── -->
-  <div id="intro">
-    <button id="skip">SKIP INTRO</button>
-    <div class="portal" id="ip"></div>
-    <p class="tx" id="l1"></p>
-    <p class="tx" id="l2"></p>
-    <h2 class="serif" id="it">QUANTUM ARENA 2.0</h2>
-    <button class="btn p" id="enter">Enter the experience</button>
-  </div>
+<!-- ═══════════════════════════════════════════
+     INTRO / TRANSMISSION OVERLAY
+════════════════════════════════════════════ -->
+<div id="intro">
+  <button id="skip">SKIP INTRO</button>
+  <div class="portal" id="ip"></div>
+  <p class="tx" id="l1"></p>
+  <p class="tx" id="l2"></p>
+  <h2 class="serif" id="it">QUANTUM ARENA 2.0</h2>
+  <button class="btn p" id="enter">Enter the experience</button>
+</div>
 
-  <!-- ── Ash Particles ── -->
-  <canvas id="ash"></canvas>
+<!-- Ash / particles canvas -->
+<canvas id="ash"></canvas>
 
-  <!-- ── Navigation ── -->
-  <nav>
-    <div class="logo serif" data-go="home">QUANTUM ARENA <b>2.0</b></div>
-    <ul>
-      <li><a data-go="home">HOME</a></li>
-      <li><a data-go="about">ABOUT</a></li>
-      <li><a data-go="experiences">EXPERIENCES</a></li>
-      <li><a data-go="contact">CONTACT</a></li>
-    </ul>
-    <button class="btn" data-go="experiences">Enter the arena</button>
-  </nav>
-
-  <!-- ── Hero ── -->
-  <section id="home">
-    <div class="layer" data-d="10"><div class="portal"></div></div>
-    <div class="layer" data-d="28">
-      <svg id="forest" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
-    </div>
-    <div class="layer" data-d="50">
-      <div class="fog"></div>
-      <div class="fog f2"></div>
-    </div>
-    <svg id="boltsvg" viewBox="0 0 1600 600" preserveAspectRatio="none">
-      <path id="bolt" d=""/>
-    </svg>
-    <div id="flash"></div>
-    <div class="vig"></div>
-    <div class="hero-in">
-      <div id="tw">
-        <h1 class="serif" id="title">
-          <span class="ln">QUANTUM</span>
-          <span class="ln">ARENA 2.0</span>
-        </h1>
-      </div>
-      <p class="tag hf">"THE GATE IS OPEN. ARE YOU READY?"</p>
-      <p class="sub hf">Enter a dimension where technology meets the unknown.</p>
-      <div class="cta-row hf">
-        <button class="btn p" data-go="experiences">Enter the arena</button>
-        <button class="btn b" data-go="about">Explore more</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── About ── -->
-  <section id="about">
-    <div class="in">
-      <div class="rail"></div>
-      <h2 class="serif rv">BEYOND THE REALITY</h2>
-      <p class="fade">Welcome to Quantum Arena 2.0 — a world of innovation, creativity, technology and extraordinary challenges.</p>
-    </div>
-  </section>
-
-  <!-- ── Experiences ── -->
-  <section id="experiences">
-    <div class="in">
-      <h2 class="serif rv">CHOOSE YOUR DIMENSION</h2>
-      <div class="grid">
-
-        <!-- Tech Arena -->
-        <article class="card">
-          <div class="face">
-            <div class="art" style="--g:radial-gradient(circle at 75% 15%,#00d9ff66,transparent 40%),repeating-linear-gradient(0deg,#00d9ff14 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,#00d9ff14 0 1px,transparent 1px 26px),linear-gradient(160deg,#04141a,#240609)"></div>
-            <svg viewBox="0 0 24 24">
-              <rect x="4" y="4" width="16" height="16" rx="2"/>
-              <rect x="9" y="9" width="6" height="6"/>
-              <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/>
-            </svg>
-            <h3 class="serif">TECH ARENA</h3>
-            <p>Where code meets the unknown.</p>
-          </div>
-        </article>
-
-        <!-- Innovation Lab -->
-        <article class="card">
-          <div class="face">
-            <div class="art" style="--g:radial-gradient(circle at 30% 80%,#c1121fcc,transparent 50%),radial-gradient(circle at 80% 30%,#00d9ff44,transparent 40%),conic-gradient(from 200deg at 50% 60%,#240609,#5a0a14,#050505,#240609)"></div>
-            <svg viewBox="0 0 24 24">
-              <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/>
-              <path d="M8.5 2h7M7 16h10"/>
-            </svg>
-            <h3 class="serif">INNOVATION LAB</h3>
-            <p>Ideas forged in the dark.</p>
-          </div>
-        </article>
-
-        <!-- Gaming Zone -->
-        <article class="card">
-          <div class="face">
-            <div class="art" style="--g:repeating-linear-gradient(0deg,#0000 0 3px,#00000055 3px 4px),radial-gradient(circle at 50% 35%,#c1121f99,transparent 55%),radial-gradient(circle at 15% 85%,#00d9ff55,transparent 40%),linear-gradient(#12030a,#050505)"></div>
-            <svg viewBox="0 0 24 24">
-              <path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/>
-              <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/>
-            </svg>
-            <h3 class="serif">GAMING ZONE</h3>
-            <p>Step through. Play on.</p>
-          </div>
-        </article>
-
-        <!-- Robotics World -->
-        <article class="card">
-          <div class="face">
-            <div class="art" style="--g:radial-gradient(circle at 50% 38%,#ff3030 0,#c1121f 7%,transparent 22%),radial-gradient(circle at 50% 100%,#00d9ff44,transparent 55%),linear-gradient(#1a0508,#050505)"></div>
-            <svg viewBox="0 0 24 24">
-              <path d="M12 8V4H8"/>
-              <rect width="16" height="12" x="4" y="8" rx="2"/>
-              <path d="M2 14h2M20 14h2M15 13v2M9 13v2"/>
-            </svg>
-            <h3 class="serif">ROBOTICS WORLD</h3>
-            <p>Machines awake.</p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CTA ── -->
-  <section id="cta">
-    <div class="portal"></div>
-    <div class="in">
-      <h2 class="serif rv">THE OTHER SIDE IS WAITING.</h2>
-      <p class="fade">Are you ready to challenge the unknown?</p>
-      <button class="btn p fade" data-go="experiences">Enter the arena</button>
-    </div>
-  </section>
-
-  <!-- ── Footer / Contact ── -->
-  <footer id="contact">
-    <div class="serif">QUANTUM ARENA 2.0</div>
-    <div class="q">REALITY IS JUST THE BEGINNING.</div>
-    <div class="soc">
-      <a href="#" aria-label="Instagram">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
-      </a>
-      <a href="#" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-      </a>
-      <a href="#" aria-label="Email">
-        <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-      </a>
-    </div>
-    <div class="org">
-      [ Organizer name ] · [ Department ] · [ College name ]<br>
-      [ contact@example.com ] · [ +00 00000 00000 ]
-    </div>
-  </footer>
-
-  <!-- ── Sound Toggle ── -->
-  <button id="snd" aria-pressed="false">
-    <span class="eq"><i></i><i></i><i></i></span>
-    <span id="sl">SOUND OFF</span>
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════ -->
+<nav id="nav">
+  <div class="logo serif" data-go="home">QUANTUM<b> 2.0</b></div>
+  <ul>
+    <li><a data-go="home">HOME</a></li>
+    <li><a data-go="domains">DIMENSIONS</a></li>
+    <li><a data-go="timeline">TRIALS</a></li>
+    <li><a data-go="prizes">PRIZES</a></li>
+    <li><a data-go="stats">CHRONICLES</a></li>
+    <li><a data-go="register">JOIN</a></li>
+    <li><a data-go="contact">CONTACT</a></li>
+  </ul>
+  <button class="btn" data-go="register">Register Now</button>
+  <button class="hamburger" id="ham" aria-label="Menu">
+    <span></span><span></span><span></span>
   </button>
-  <div id="ytbg" aria-hidden="true"></div>
+</nav>
 
-  <!-- ── Scripts ── -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="main.js"></script>
-  <script src="https://www.youtube.com/iframe_api"></script>
+<!-- Mobile drawer -->
+<div id="drawer">
+  <button id="drawerClose" aria-label="Close">✕</button>
+  <ul>
+    <li><a data-go="home">HOME</a></li>
+    <li><a data-go="domains">DIMENSIONS</a></li>
+    <li><a data-go="timeline">TRIALS</a></li>
+    <li><a data-go="prizes">PRIZES</a></li>
+    <li><a data-go="stats">CHRONICLES</a></li>
+    <li><a data-go="register">JOIN</a></li>
+    <li><a data-go="contact">CONTACT</a></li>
+  </ul>
+  <button class="btn p" data-go="register" style="margin-top:2rem">Register Now</button>
+</div>
+<div id="drawerOverlay"></div>
+
+<!-- ═══════════════════════════════════════════
+     I · HERO
+════════════════════════════════════════════ -->
+<section id="home">
+  <div class="layer" data-d="10"><div class="portal"></div></div>
+  <div class="layer" data-d="28">
+    <svg id="forest" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+  </div>
+  <div class="layer" data-d="50">
+    <div class="fog"></div>
+    <div class="fog f2"></div>
+  </div>
+  <svg id="boltsvg" viewBox="0 0 1600 600" preserveAspectRatio="none"><path id="bolt" d=""/></svg>
+  <div id="flash"></div>
+  <div class="vig"></div>
+  <div class="hero-in">
+    <p class="eyebrow hf fade">[ COLLEGE NAME ] PRESENTS</p>
+    <div id="tw">
+      <h1 class="serif" id="title">
+        <span class="ln">QUANTUM</span>
+        <span class="ln">ARENA 2.0</span>
+      </h1>
+    </div>
+    <p class="tag hf">"THE GATE IS OPEN. FOUR DIMENSIONS WAIT."</p>
+    <p class="sub hf">Enter a world where technology meets the unknown — pick your dimension, survive the trials, claim the prize.</p>
+    <div class="cta-row hf">
+      <button class="btn p" data-go="register">Register Now</button>
+      <button class="btn b" data-go="domains">Explore Dimensions</button>
+    </div>
+    <div class="hero-meta hf">
+      <span>📍 [ College Name ], [ City ]</span>
+      <span class="sep">·</span>
+      <span>🗓 [ Event Date ]</span>
+      <span class="sep">·</span>
+      <span>💰 ₹[ Prize Pool ]+ in prizes</span>
+    </div>
+  </div>
+  <!-- Scroll cue -->
+  <div class="scroll-cue hf">
+    <span>SCROLL DOWN</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     II · ABOUT
+════════════════════════════════════════════ -->
+<section id="about">
+  <div class="in">
+    <div class="rail"></div>
+    <h2 class="serif rv">BEYOND THE REALITY</h2>
+    <p class="fade">Welcome to Quantum Arena 2.0 — a world of innovation, creativity, technology and extraordinary challenges. Four dimensions stand. Only the strongest pass through.</p>
+    <div class="about-badges fade">
+      <div class="badge"><span class="badge-num">4</span><span>Dimensions</span></div>
+      <div class="badge"><span class="badge-num">24<small>h</small></span><span>Grand Finale</span></div>
+      <div class="badge"><span class="badge-num">∞</span><span>Ideas</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     III · DIMENSIONS (DOMAINS)
+════════════════════════════════════════════ -->
+<section id="domains">
+  <div class="in">
+    <p class="sec-label rv">I · THE DIMENSIONS</p>
+    <h2 class="serif rv">CHOOSE YOUR DIMENSION</h2>
+    <p class="sec-sub fade">Every problem statement lives inside one of these four. Pick the one your team wants to build for.</p>
+    <div class="grid">
+
+      <!-- Tech Arena -->
+      <article class="card" data-dim="I">
+        <div class="face">
+          <div class="art" style="--g:radial-gradient(circle at 75% 15%,#00d9ff66,transparent 40%),repeating-linear-gradient(0deg,#00d9ff14 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,#00d9ff14 0 1px,transparent 1px 26px),linear-gradient(160deg,#04141a,#240609)"></div>
+          <div class="dim-num">I</div>
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg>
+          <h3 class="serif">TECH ARENA</h3>
+          <p class="dim-flavor">Guarded by <em>The Mind Flayer</em></p>
+          <p>Where code meets the unknown — build systems that survive the Upside Down.</p>
+          <div class="tags"><span>Hacking</span><span>AI / ML</span><span>Cybersecurity</span></div>
+          <div class="dim-count">7 problem statements</div>
+        </div>
+      </article>
+
+      <!-- Innovation Lab -->
+      <article class="card" data-dim="II">
+        <div class="face">
+          <div class="art" style="--g:radial-gradient(circle at 30% 80%,#c1121fcc,transparent 50%),radial-gradient(circle at 80% 30%,#00d9ff44,transparent 40%),conic-gradient(from 200deg at 50% 60%,#240609,#5a0a14,#050505,#240609)"></div>
+          <div class="dim-num">II</div>
+          <svg viewBox="0 0 24 24"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7M7 16h10"/></svg>
+          <h3 class="serif">INNOVATION LAB</h3>
+          <p class="dim-flavor">Guarded by <em>Eleven</em></p>
+          <p>Ideas forged in the dark — wield your mind to bend the rules of what's possible.</p>
+          <div class="tags"><span>IoT</span><span>Robotics</span><span>Hardware</span></div>
+          <div class="dim-count">7 problem statements</div>
+        </div>
+      </article>
+
+      <!-- Gaming Zone -->
+      <article class="card" data-dim="III">
+        <div class="face">
+          <div class="art" style="--g:repeating-linear-gradient(0deg,#0000 0 3px,#00000055 3px 4px),radial-gradient(circle at 50% 35%,#c1121f99,transparent 55%),radial-gradient(circle at 15% 85%,#00d9ff55,transparent 40%),linear-gradient(#12030a,#050505)"></div>
+          <div class="dim-num">III</div>
+          <svg viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg>
+          <h3 class="serif">GAMING ZONE</h3>
+          <p class="dim-flavor">Guarded by <em>The Demogorgon</em></p>
+          <p>Step through. Play on. Only the sharpest survive the demo-pits.</p>
+          <div class="tags"><span>Game Dev</span><span>XR / VR</span><span>Simulation</span></div>
+          <div class="dim-count">7 problem statements</div>
+        </div>
+      </article>
+
+      <!-- Robotics World -->
+      <article class="card" data-dim="IV">
+        <div class="face">
+          <div class="art" style="--g:radial-gradient(circle at 50% 38%,#ff3030 0,#c1121f 7%,transparent 22%),radial-gradient(circle at 50% 100%,#00d9ff44,transparent 55%),linear-gradient(#1a0508,#050505)"></div>
+          <div class="dim-num">IV</div>
+          <svg viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
+          <h3 class="serif">ROBOTICS WORLD</h3>
+          <p class="dim-flavor">Guarded by <em>The Demodog</em></p>
+          <p>Machines awake in the shadow realm — build what should not exist.</p>
+          <div class="tags"><span>Autonomous</span><span>Drones</span><span>Embedded</span></div>
+          <div class="dim-count">7 problem statements</div>
+        </div>
+      </article>
+
+    </div>
+    <div class="center-cta fade">
+      <a class="btn b" href="#">View all problem statements</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     IV · TIMELINE / TRIALS
+════════════════════════════════════════════ -->
+<section id="timeline">
+  <div class="in">
+    <p class="sec-label rv">II · THE TRIALS</p>
+    <h2 class="serif rv">THREE TRIALS. ONE GATE.</h2>
+    <p class="sec-sub fade">Every team climbs the same three steps — from a signal in the dark to a living build, forged live on finale night.</p>
+    <div class="tl-track">
+
+      <div class="tl-item fade">
+        <div class="tl-dot"></div>
+        <div class="tl-date">[ Registration Open ]<br><small>to [ Deadline ]</small></div>
+        <div class="tl-card">
+          <div class="tl-num">01</div>
+          <h4>OPEN THE GATE</h4>
+          <p>Registration opens. Pick a problem statement, form your team (up to 6) and submit your idea deck by the deadline.</p>
+          <div class="tl-tags"><span>Registration</span><span>Team Formation</span><span>PPT Submission</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-dot"></div>
+        <div class="tl-date">[ Evaluation Period ]</div>
+        <div class="tl-card">
+          <div class="tl-num">02</div>
+          <h4>SURVIVE THE UPSIDE DOWN</h4>
+          <p>Shortlisted teams present their ideas to judges online. The ones who don't get lost make it to the finale.</p>
+          <div class="tl-tags"><span>Online Evaluation</span><span>Judging</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item fade">
+        <div class="tl-dot"></div>
+        <div class="tl-date">[ Results Date ]</div>
+        <div class="tl-card">
+          <div class="tl-num">03</div>
+          <h4>SIGNALS FROM THE OTHER SIDE</h4>
+          <p>Round 1 results announced. The chosen ones are called through the Gate.</p>
+          <div class="tl-tags"><span>Shortlist Announced</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item fade tl-finale">
+        <div class="tl-dot"></div>
+        <div class="tl-date">[ Grand Finale Date ]</div>
+        <div class="tl-card">
+          <div class="tl-num">04</div>
+          <h4>GRAND FINALE — 24H BUILD</h4>
+          <p>24 hours of building, live at [ College Name ]. The Gate closes. Only winners walk back.</p>
+          <div class="tl-tags"><span>On-site</span><span>24 Hours</span><span>[ College Name ]</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     V · PRIZES
+════════════════════════════════════════════ -->
+<section id="prizes">
+  <div class="in">
+    <p class="sec-label rv">III · THE PRIZE</p>
+    <h2 class="serif rv">CLAIM WHAT'S YOURS.</h2>
+    <p class="sec-sub fade">The Upside Down gives back — but only to those who make it through.</p>
+    <div class="prize-pool-banner fade">
+      <span class="prize-total">₹[ X ] Lakhs+</span>
+      <span class="prize-label">IN PRIZES FOR TEAMS THAT BUILD WHAT MATTERS</span>
+    </div>
+    <div class="prize-row">
+      <div class="prize-card fade" data-rank="2">
+        <div class="prize-crown">🥈</div>
+        <div class="prize-place">2<sup>nd</sup></div>
+        <div class="prize-amount">₹[ X ]</div>
+        <div class="prize-note">Runners Up</div>
+      </div>
+      <div class="prize-card fade winner" data-rank="1">
+        <div class="prize-crown">👑</div>
+        <div class="prize-place">1<sup>st</sup></div>
+        <div class="prize-amount">₹[ X ]</div>
+        <div class="prize-note">Grand Winner</div>
+        <div class="prize-glow"></div>
+      </div>
+      <div class="prize-card fade" data-rank="3">
+        <div class="prize-crown">🥉</div>
+        <div class="prize-place">3<sup>rd</sup></div>
+        <div class="prize-amount">₹[ X ]</div>
+        <div class="prize-note">2nd Runner Up</div>
+      </div>
+    </div>
+    <p class="fade" style="text-align:center;color:#9a8f8f;margin-top:2rem;font-size:.85rem">+ Special category prizes, goodies and certificates for all finalists</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     VI · STATS / CHRONICLE
+════════════════════════════════════════════ -->
+<section id="stats">
+  <div class="in">
+    <p class="sec-label rv">IV · THE CHRONICLE</p>
+    <h2 class="serif rv">LAST YEAR'S SURVIVORS.</h2>
+    <p class="sec-sub fade">What the last Quantum Arena looked like in numbers. This year, you add to the legend.</p>
+    <div class="stats-row">
+      <div class="stat-item fade">
+        <span class="stat-n" data-target="650">0</span><span class="stat-suf">+</span>
+        <span class="stat-l">Teams Entered</span>
+      </div>
+      <div class="stat-item fade">
+        <span class="stat-n" data-target="100">0</span><span class="stat-suf">+</span>
+        <span class="stat-l">Judges</span>
+      </div>
+      <div class="stat-item fade">
+        <span class="stat-n" data-target="24">0</span><span class="stat-suf">h</span>
+        <span class="stat-l">Grand Finale</span>
+      </div>
+      <div class="stat-item fade">
+        <span class="stat-n" data-target="4">0</span><span class="stat-suf"></span>
+        <span class="stat-l">Dimensions</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     VII · REGISTER / JOIN
+════════════════════════════════════════════ -->
+<section id="register">
+  <div class="portal rp"></div>
+  <div class="in">
+    <p class="sec-label rv">V · JOIN</p>
+    <h2 class="serif rv">GATHER YOUR PARTY.</h2>
+    <p class="sec-sub fade">The Gate is open. Only the prepared pass through.</p>
+    <div class="reg-grid">
+
+      <div class="reg-card fade">
+        <div class="reg-icon">👥</div>
+        <h4>Team Size</h4>
+        <p>Up to <strong>6 members</strong><br>Students from any college</p>
+      </div>
+
+      <div class="reg-card fade">
+        <div class="reg-icon">💸</div>
+        <h4>Registration Fee</h4>
+        <p><strong>₹600</strong> for teams of 1–5<br><strong>₹700</strong> for teams of 6</p>
+      </div>
+
+      <div class="reg-card fade">
+        <div class="reg-icon">📍</div>
+        <h4>Venue</h4>
+        <p><strong>[ College Name ]</strong><br>Grand Finale, [ City ]</p>
+      </div>
+
+      <div class="reg-card fade">
+        <div class="reg-icon">🗓</div>
+        <h4>Key Dates</h4>
+        <p>Registration: <strong>[ Date ]</strong><br>Finale: <strong>[ Date ]</strong></p>
+      </div>
+
+    </div>
+    <div class="center-cta fade" style="margin-top:3.5rem">
+      <a class="btn p" href="#">Register Your Team</a>
+      <a class="btn b" href="#">View Problem Statements</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     VIII · FAQ
+════════════════════════════════════════════ -->
+<section id="faq">
+  <div class="in">
+    <p class="sec-label rv">VI · SIGNALS</p>
+    <h2 class="serif rv">FREQUENTLY ASKED.</h2>
+    <div class="faq-list">
+
+      <details class="faq-item fade">
+        <summary>Who can participate?</summary>
+        <p>Any college student — from first year to final year. Teams can be from the same college or cross-college.</p>
+      </details>
+
+      <details class="faq-item fade">
+        <summary>Do I need a team to register?</summary>
+        <p>You can register solo, but we strongly recommend a team of 2–6 for the best experience across all dimensions.</p>
+      </details>
+
+      <details class="faq-item fade">
+        <summary>What should I bring to the finale?</summary>
+        <p>Your laptop, chargers, any hardware you need, college ID, and your best ideas. Food and beverages will be provided during the 24-hour finale.</p>
+      </details>
+
+      <details class="faq-item fade">
+        <summary>Can we change our problem statement after registering?</summary>
+        <p>Changes are allowed up to 48 hours before the online evaluation round. Contact the organisers via email.</p>
+      </details>
+
+      <details class="faq-item fade">
+        <summary>Is there accommodation for outstation teams?</summary>
+        <p>Yes — limited accommodation is available on campus for outstation teams attending the finale. Details shared after shortlisting.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     IX · FOOTER / CONTACT
+════════════════════════════════════════════ -->
+<footer id="contact">
+  <div class="footer-top">
+    <div class="serif footer-brand">QUANTUM ARENA <span class="red">2.0</span></div>
+    <div class="q">THE GATE NEVER FULLY CLOSES.</div>
+  </div>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <h5>QUICK LINKS</h5>
+      <ul>
+        <li><a data-go="domains">Dimensions</a></li>
+        <li><a data-go="timeline">Trials</a></li>
+        <li><a data-go="prizes">Prizes</a></li>
+        <li><a data-go="register">Register</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>CONTACT</h5>
+      <ul>
+        <li>[ contact@example.com ]</li>
+        <li>[ +00 00000 00000 ]</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>FOLLOW</h5>
+      <div class="soc">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg>
+        </a>
+        <a href="#" aria-label="Email">
+          <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="org">[ Organizer name ] · [ Department ] · [ College name ] · [ City ]</div>
+    <div class="copy">© 2026 Quantum Arena 2.0. All dimensions reserved.</div>
+  </div>
+</footer>
+
+<!-- Sound Toggle -->
+<button id="snd" aria-pressed="false">
+  <span class="eq"><i></i><i></i><i></i></span>
+  <span id="sl">SOUND OFF</span>
+</button>
+<div id="ytbg" aria-hidden="true"></div>
+
+<!-- Back to top -->
+<button id="btt" aria-label="Back to top" title="Back to top">↑</button>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>
