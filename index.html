@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quantum Arena 2.0 — The Upside Down</title>
+  <meta name="description" content="Cinematic single-page landing page for Quantum Arena 2.0, a college technical event themed on Stranger Things and the Upside Down.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="lock">
+
+  <!-- ── Intro Overlay ── -->
+  <div id="intro">
+    <button id="skip">SKIP INTRO</button>
+    <div class="portal" id="ip"></div>
+    <p class="tx" id="l1"></p>
+    <p class="tx" id="l2"></p>
+    <h2 class="serif" id="it">QUANTUM ARENA 2.0</h2>
+    <button class="btn p" id="enter">Enter the experience</button>
+  </div>
+
+  <!-- ── Ash Particles ── -->
+  <canvas id="ash"></canvas>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <div class="logo serif" data-go="home">QUANTUM ARENA <b>2.0</b></div>
+    <ul>
+      <li><a data-go="home">HOME</a></li>
+      <li><a data-go="about">ABOUT</a></li>
+      <li><a data-go="experiences">EXPERIENCES</a></li>
+      <li><a data-go="contact">CONTACT</a></li>
+    </ul>
+    <button class="btn" data-go="experiences">Enter the arena</button>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section id="home">
+    <div class="layer" data-d="10"><div class="portal"></div></div>
+    <div class="layer" data-d="28">
+      <svg id="forest" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+    </div>
+    <div class="layer" data-d="50">
+      <div class="fog"></div>
+      <div class="fog f2"></div>
+    </div>
+    <svg id="boltsvg" viewBox="0 0 1600 600" preserveAspectRatio="none">
+      <path id="bolt" d=""/>
+    </svg>
+    <div id="flash"></div>
+    <div class="vig"></div>
+    <div class="hero-in">
+      <div id="tw">
+        <h1 class="serif" id="title">
+          <span class="ln">QUANTUM</span>
+          <span class="ln">ARENA 2.0</span>
+        </h1>
+      </div>
+      <p class="tag hf">"THE GATE IS OPEN. ARE YOU READY?"</p>
+      <p class="sub hf">Enter a dimension where technology meets the unknown.</p>
+      <div class="cta-row hf">
+        <button class="btn p" data-go="experiences">Enter the arena</button>
+        <button class="btn b" data-go="about">Explore more</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about">
+    <div class="in">
+      <div class="rail"></div>
+      <h2 class="serif rv">BEYOND THE REALITY</h2>
+      <p class="fade">Welcome to Quantum Arena 2.0 — a world of innovation, creativity, technology and extraordinary challenges.</p>
+    </div>
+  </section>
+
+  <!-- ── Experiences ── -->
+  <section id="experiences">
+    <div class="in">
+      <h2 class="serif rv">CHOOSE YOUR DIMENSION</h2>
+      <div class="grid">
+
+        <!-- Tech Arena -->
+        <article class="card">
+          <div class="face">
+            <div class="art" style="--g:radial-gradient(circle at 75% 15%,#00d9ff66,transparent 40%),repeating-linear-gradient(0deg,#00d9ff14 0 1px,transparent 1px 26px),repeating-linear-gradient(90deg,#00d9ff14 0 1px,transparent 1px 26px),linear-gradient(160deg,#04141a,#240609)"></div>
+            <svg viewBox="0 0 24 24">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/>
+            </svg>
+            <h3 class="serif">TECH ARENA</h3>
+            <p>Where code meets the unknown.</p>
+          </div>
+        </article>
+
+        <!-- Innovation Lab -->
+        <article class="card">
+          <div class="face">
+            <div class="art" style="--g:radial-gradient(circle at 30% 80%,#c1121fcc,transparent 50%),radial-gradient(circle at 80% 30%,#00d9ff44,transparent 40%),conic-gradient(from 200deg at 50% 60%,#240609,#5a0a14,#050505,#240609)"></div>
+            <svg viewBox="0 0 24 24">
+              <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/>
+              <path d="M8.5 2h7M7 16h10"/>
+            </svg>
+            <h3 class="serif">INNOVATION LAB</h3>
+            <p>Ideas forged in the dark.</p>
+          </div>
+        </article>
+
+        <!-- Gaming Zone -->
+        <article class="card">
+          <div class="face">
+            <div class="art" style="--g:repeating-linear-gradient(0deg,#0000 0 3px,#00000055 3px 4px),radial-gradient(circle at 50% 35%,#c1121f99,transparent 55%),radial-gradient(circle at 15% 85%,#00d9ff55,transparent 40%),linear-gradient(#12030a,#050505)"></div>
+            <svg viewBox="0 0 24 24">
+              <path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/>
+              <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/>
+            </svg>
+            <h3 class="serif">GAMING ZONE</h3>
+            <p>Step through. Play on.</p>
+          </div>
+        </article>
+
+        <!-- Robotics World -->
+        <article class="card">
+          <div class="face">
+            <div class="art" style="--g:radial-gradient(circle at 50% 38%,#ff3030 0,#c1121f 7%,transparent 22%),radial-gradient(circle at 50% 100%,#00d9ff44,transparent 55%),linear-gradient(#1a0508,#050505)"></div>
+            <svg viewBox="0 0 24 24">
+              <path d="M12 8V4H8"/>
+              <rect width="16" height="12" x="4" y="8" rx="2"/>
+              <path d="M2 14h2M20 14h2M15 13v2M9 13v2"/>
+            </svg>
+            <h3 class="serif">ROBOTICS WORLD</h3>
+            <p>Machines awake.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section id="cta">
+    <div class="portal"></div>
+    <div class="in">
+      <h2 class="serif rv">THE OTHER SIDE IS WAITING.</h2>
+      <p class="fade">Are you ready to challenge the unknown?</p>
+      <button class="btn p fade" data-go="experiences">Enter the arena</button>
+    </div>
+  </section>
+
+  <!-- ── Footer / Contact ── -->
+  <footer id="contact">
+    <div class="serif">QUANTUM ARENA 2.0</div>
+    <div class="q">REALITY IS JUST THE BEGINNING.</div>
+    <div class="soc">
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="#" aria-label="Email">
+        <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
+    </div>
+    <div class="org">
+      [ Organizer name ] · [ Department ] · [ College name ]<br>
+      [ contact@example.com ] · [ +00 00000 00000 ]
+    </div>
+  </footer>
+
+  <!-- ── Sound Toggle ── -->
+  <button id="snd" aria-pressed="false">
+    <span class="eq"><i></i><i></i><i></i></span>
+    <span id="sl">SOUND OFF</span>
+  </button>
+  <div id="ytbg" aria-hidden="true"></div>
+
+  <!-- ── Scripts ── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
