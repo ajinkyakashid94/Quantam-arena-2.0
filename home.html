@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quantum Arena 2.0 — Home</title>
+  <meta name="description" content="Enter Quantum Arena 2.0, a college technical fest at Navsahyadri, Pune.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,900;1,6..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+  <header id="nav-wrap">
+    <nav id="nav" aria-label="Primary Navigation">
+      <a class="logo serif" href="home.html">QUANTUM<b> 2.0</b></a>
+      <ul>
+        <li><a class="active" aria-current="page" href="home.html">HOME</a></li>
+        <li><a href="dimensions.html">DIMENSIONS</a></li>
+        <li><a href="trials.html">TRIALS</a></li>
+        <li><a href="prizes.html">PRIZES</a></li>
+        <li><a href="chronicles.html">CHRONICLES</a></li>
+        <li><a href="join.html">JOIN</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+      <a class="btn nav-cta" href="join.html">Register Now</a>
+      <button class="hamburger" id="ham" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div id="drawer" aria-hidden="true">
+    <button id="drawerClose" type="button" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="drawer-eyebrow">NAVIGATION</div>
+    <ul>
+      <li><a aria-current="page" href="home.html"><span>00</span>HOME</a></li>
+      <li><a href="dimensions.html"><span>01</span>DIMENSIONS</a></li>
+      <li><a href="trials.html"><span>02</span>TRIALS</a></li>
+      <li><a href="prizes.html"><span>03</span>PRIZES</a></li>
+      <li><a href="chronicles.html"><span>04</span>CHRONICLES</a></li>
+      <li><a href="join.html"><span>05</span>JOIN</a></li>
+      <li><a href="contact.html"><span>06</span>CONTACT</a></li>
+    </ul>
+    <a class="btn p" href="join.html" style="margin-top:2rem;width:100%;justify-content:center">Register Now</a>
+  </div>
+  <div id="drawerOverlay"></div>
+
+  <main>
+    <section id="home">
+      <div class="hero-sky" aria-hidden="true"></div>
+      <div class="hero-rays" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="layer" aria-hidden="true">
+        <div class="portal"></div>
+        <div class="rift-ring"></div>
+        <div class="fog"></div>
+        <div class="fog f2"></div>
+      </div>
+      <div class="hero-horizon" aria-hidden="true"></div>
+      <div class="vig" aria-hidden="true"></div>
+
+      <div class="hero-hud hf" aria-hidden="true">
+        <span class="hud-l">SECTOR 04 // HAWKINS LAB</span>
+        <span class="hud-r">GATE STATUS <i class="hud-live"></i> BREACHED</span>
+      </div>
+
+      <div class="hero-in">
+        <div class="eyebrow hf">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>NAVSAHYADRI EDUCATION SOCIETY'S GROUP OF INSTITUTIONS, PUNE PRESENTS</span>
+        </div>
+        <div id="tw">
+          <h1 class="serif" id="title">
+            <span class="ln">QUANTUM</span>
+            <span class="ln">ARENA 2.0</span>
+          </h1>
+        </div>
+        <div class="tag-wrap hf">
+          <span class="tag-rule" aria-hidden="true"></span>
+          <p class="tag">"THE GATE IS OPEN. FOUR DIMENSIONS WAIT."</p>
+          <span class="tag-rule" aria-hidden="true"></span>
+        </div>
+        <p class="sub hf">Enter a world where technology meets the unknown — pick your dimension, survive the trials, claim the prize.</p>
+        <div class="cta-row hf">
+          <a class="btn p" href="join.html">
+            <span>Register Now</span>
+            <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn b" href="dimensions.html">Explore Dimensions</a>
+        </div>
+        <div class="hero-meta hf">
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Navsahyadri Education Society's Group Of Institutions, Pune
+          </span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="meta-item">[ Event Date ]</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="meta-item">₹[ Prize Pool ]+ in prizes</span>
+        </div>
+        <div class="hero-pillars hf" role="group" aria-label="Explore event dimensions">
+          <a class="hpill" href="dimensions.html"><span>I</span>Tech Arena</a>
+          <a class="hpill" href="dimensions.html"><span>II</span>Innovation Lab</a>
+          <a class="hpill" href="dimensions.html"><span>III</span>Gaming Zone</a>
+          <a class="hpill" href="dimensions.html"><span>IV</span>Robotics World</a>
+        </div>
+        <p class="pillar-hint hf">Explore the four dimensions</p>
+      </div>
+      <div class="scroll-cue hf" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+  </main>
+  <script src="home.js"></script>
+</body>
+</html>
